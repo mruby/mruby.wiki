@@ -105,6 +105,6 @@ we_connected(mrb_state* mrb, mrb_value self){
 Compile (see above) and run. You will get the output `result: 2`. Now edit the Ruby file and change the get_version to return 1. Do not compile, just run the executable again, and see the output `result: 1
 Connection failed`.
 
-This will give you unlimited results, as you don't even need to recompile to update your Ruby code. Image writing unit-tests in Ruby calling your C-methods in classes. You will be able to mock classes the Ruby-way.
+This will give you unlimited results, as you don't even need to recompile to update your Ruby code. Image writing unit-tests in Ruby calling your C-methods in classes. You will be able to mock (semi)classes the Ruby-way.
 
-Passing the arguments is quite straightforward (both ways). But someone might update this page with some code on how to pass a C struct to Ruby and use the result.
+Passing the arguments is quite straightforward (both ways). But maybe someone can update this page with some code on how to pass a C struct to Ruby and use the result.
