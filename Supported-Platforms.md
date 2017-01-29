@@ -28,7 +28,8 @@ Currently, mruby compiles and runs under the platforms reported hereafter.
 |4fd28def |Debian Jessie      |armv7l         |GCC 4.9.1          |YES     |
 |69ba4f0e |Debian Jessie      |mipsel         |GCC 4.9.1          |YES     |
 |b48514bd |Fedora 18          |Core2Duo P8400 |GCC 4.7.2          |YES     |
-
+|64209514 |Debian Jessie      |ARMv8          |GCC 4.9.2          |YES     |
+|64209514 |Debian Jessie      |ARMv8          |Clang 3.5.0        |YES     |
 ## Freestanding / Semi-hosted environments
 
 |SHA      |Target board       |CPU          |Toolchain          |Compiles|
