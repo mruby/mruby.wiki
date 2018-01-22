@@ -21,7 +21,7 @@ The list of platforms/toolchains on which mruby is **known** to compile (or not)
 
 ## Stable versions
 
-In 2014-01-31, mruby Forum has reelased stable version(v1.0.0) of mruby.
+In 2014-01-31, mruby Forum has released stable version(v1.0.0) of mruby.
 
 * Official Repository: https://github.com/mruby-Forum/mruby
 
