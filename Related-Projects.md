@@ -82,7 +82,7 @@
 
 ## Device / Platform specific
 
-* [MobiRuby](http://mobiruby.org/) Ruby + iOS = Super awesome! by [masuidrive](https://github.com/masuidrive)
+* [MobiRuby](https://github.com/mobiruby/mobiruby-ios) Ruby + iOS = Super awesome! by [masuidrive](https://github.com/masuidrive)
 * [mruby-Wiring](https://github.com/akiray03/mruby-Wiring) Binding for Wiring function of the Raspberry Pi by [akiray03](https://github.com/akiray03)
 * [mruby-eject](https://github.com/mattn/mruby-eject) Eject CD-ROM by [mattn](https://github.com/mattn)
 * [mruby-rpm-spec](https://github.com/iij/mruby-rpm-spec) Linux RPM spec file by [iij](https://github.com/iij)
